@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Праздники России</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #fff9e5, #ffe0b2);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+  }
+  h1 {
+    text-align: center;
+    font-size: 2.8em;
+    background: linear-gradient(45deg, #ffd54f, #ffa726);
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff8e1;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+  .holiday {
+    background: linear-gradient(135deg, #ffe082, #ffcc80);
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 750px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .holiday:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .date {
+    font-weight: bold;
+    font-size: 1.2em;
+    background: linear-gradient(45deg, #ffd54f, #ffa726);
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+  .description {
+    font-size: 1em;
+    line-height: 1.5;
+  }
+  button {
+    background: linear-gradient(45deg, #ffd54f, #ffa726);
+    border: none;
+    padding: 10px 15px;
+    margin-left: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    transition: background 0.3s;
+  }
+  button:hover {
+    background: linear-gradient(45deg, #ffa726, #ffd54f);
+  }
+</style>
+</head>
+<body>
+
+<h1>Праздники России</h1>
+
+<div class="holiday">
+  <div class="header">
+    <div class="date">1 января — Новый год</div>
+    <button onclick="showFacts('Новый год')">Интересный факт</button>
+  </div>
+  <div class="description">
+    Главный зимний праздник, встречается дружно с салютами, застольями и подарками по всей стране.
+  </div>
+</div>
+
+<div class="holiday">
+  <div class="header">
+    <div class="date">7 января — Рождество Христово</div>
+    <button onclick="showFacts('Рождество')">Интересный факт</button>
+  </div>
+  <div class="description">
+    Православный праздник, отмечающий рождение Иисуса Христа. В церквях — службы, свечи и вера.
+  </div>
+</div>
+
+<div class="holiday">
+  <div class="header">
+    <div class="date">23 февраля — День защитника Отечества</div>
+    <button onclick="showFacts('День защитника')">Интересный факт</button>
+  </div>
+  <div class="description">
+    День всех мужчин и защитников Родины, поздравления, подарки и торжественные мероприятия.
+  </div>
+</div>
+
+<div class="holiday">
+  <div class="header">
+    <div class="date">8 марта — Международный женский день</div>
+    <button onclick="showFacts('Международный женский день')">Интересный факт</button>
+  </div>
+  <div class="description">
+    День признания красоты, тепла и любви — поздравления, цветы и признания в любви.
+  </div>
+</div>
+
+<div class="holiday">
+  <div class="header">
+    <div class="date">1 мая — Праздник Весны и Труда</div>
+    <button onclick="showFacts('Праздник Весны')">Интересный факт</button>
+  </div>
+  <div class="description">
+    Дань труду и весне — демонстрации, гулянья под ярким солнцем.
+  </div>
+</div>
+
+<div class="holiday">
+  <div class="header">
+    <div class="date">9 мая — День Победы</div>
+    <button onclick="showFacts('День Победы')">Интересный факт</button>
+  </div>
+  <div class="description">
+    Память о победе в ВОВ, парады, ветераны, салюты и песни военных лет.
+  </div>
+</div>
+
+<div class="holiday">
+  <div class="header">
+    <div class="date">12 июня — День России</div>
+    <button onclick="showFacts('День России')">Интересный факт</button>
+  </div>
+  <div class="description">
+    День национального единства и независимости, гордость за свою страну.
+  </div>
+</div>
+
+<div class="holiday">
+  <div class="header">
+    <div class="date">4 ноября — День народного единства</div>
+    <button onclick="showFacts('День народного единства')">Интересный факт</button>
+  </div>
+  <div class="description">
+    Отмечает сплочённость народа и освобождение от интервентов в 1612 году.
+  </div>
+</div>
+
+<script>
+  function showFacts(holidayName) {
+    let facts = {
+      'Новый год': 'В России отмечают с 1700-х годов, и этот праздник зародился как церковный, а стал народным.',
+      'Рождество': 'Отмечается по православному календарю, в России более духовное, чем светское событие.',
+      'День защитника': 'Изначально связан с советской армией, потом стал днем всех мужчин страны.',
+      'Международный женский день': 'Праздник, появился в начале XX века, отмечается во многих странах мира.',
+      'Праздник Весны': 'Ассоциируется с приходом тепла и пробуждением природы.',
+      'День Победы': 'Отмечается с 1945 года, один из самых важных праздников для россиян.',
+      'День России': 'Объявлен в 1992 году после распада СССР.',
+      'День народного единства': 'Возникает в память о событиях 1612 года, когда народ объединялся для спасения страны.'
+    };
+    alert(facts[holidayName] || 'Информация недоступна.');
+  }
+</script>
+
+</body>
+</html>
